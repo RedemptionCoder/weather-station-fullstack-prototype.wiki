@@ -1,1 +1,1 @@
-Welcome to the weather-station-fullstack-prototype wiki!
+Welcome to the weather-station-fullstack-prototype Wiki! Please use the links on the right to navigate this wiki, or for a better experience go to the [App Prototype Website](https://anthonygibbons.com/weather-live).
