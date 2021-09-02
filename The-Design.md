@@ -11,7 +11,7 @@ The stack can be divided into two parts, the **back-end** and the **front-end**.
 ## The Back-end
 The back-end involves **forwarding** the weather data from the weather station to the App Server and making the data available to the web client/browser. This process involves the **Site Server** and the **App Server** software. 
 ### The Weather Station **Site Server** Daemon (wsssd)
-The Weather Station Site Server (wsssd) is a software component developed in `Java SE 11`. It captures data from the weather station via it's `JSON `API and forwards this data to the App Server's `PHP `receiving interface. **This occurs every 2.5 seconds** continuously unless the service/daemon is stopped. 
+The Weather Station Site Server (wsssd) is a software component developed in `Java SE 11`. It captures data from the weather station via it's `JSON` API and forwards this data to the App Server's `PHP` receiving interface. **This occurs every 2.5 seconds** continuously unless the service/daemon is stopped. 
 <br>
 <br>
 <br>
