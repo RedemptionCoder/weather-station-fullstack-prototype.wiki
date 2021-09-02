@@ -1,1 +1,0 @@
-[Next](https://github.com/RedemptionCoder/weather-station-fullstack-prototype/wiki/The-Problem)
